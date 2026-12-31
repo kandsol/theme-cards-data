@@ -11,6 +11,6 @@ if [ "$(git diff -U0 -- cards.json | grep -E '^[+-][^+-]' | grep -v -E '"exporte
 git add cards.json
 git commit -q -m "테마주 카드 갱신 $(TZ=Asia/Seoul date '+%m/%d %H:%M')
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01Uc2Qw82BcQWCLbQxFt8vE7"
 git push -q origin main && echo "푸시 완료"
